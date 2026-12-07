@@ -1,0 +1,6 @@
+{
+  "name": "ResumeLens AI",
+  "description": "An AI Resume Analyzer providing instant ATS scoring, keyword gap matching, formatting checks, and quantified bullet rewrites.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
